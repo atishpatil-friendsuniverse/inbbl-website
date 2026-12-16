@@ -15,7 +15,7 @@ export const Hero: React.FC = () => {
           <h1
             className="font-display font-bold text-inbbl-ink leading-[0.88] tracking-[-0.03em] text-[clamp(3.75rem,21vw,6.25rem)] sm:text-[clamp(6rem,18vw,17.5rem)] select-none text-center"
           >
-            Inbbl
+            Inbble
           </h1>
         </div>
 
